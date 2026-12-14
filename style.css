@@ -17,18 +17,37 @@
     padding-bottom: 4rem;
 }
 
+
+:root {
+  --color-background: #f4ebde;
+  --color-main: #3d655c;
+  --color-main-dark: #243131;
+  --color-text: #fff8ee;
+  --color-text-dark: #0f1515;
+}
+
+/** colors **/
+body {
+    background-color: var(--color-background);
+}
 a {
     text-decoration: none;
 }
+.btn {
+    background-color: var(--color-main);
+}
 
+.navbar {
+    background-color: var(--color-main-dark);
+    opacity: 0.9;
+}
 /* display background dark color on navbar scroll */
 .navbarScroll.navbarDark {
-    /* background-color: #1b1b1b; */
-    background-color: #243131;
+    opacity: 1;
 }
 
 .navbar-dark .navbar-nav .nav-link {
-    color: white;
+    color: var(--color-text);
 }
 
 /* hero background image */
@@ -52,7 +71,7 @@ a {
     top: 50%;
     left: 50%;
     transform: translate(-50%, -50%);
-    color: white;
+    color: var(--color-text);
 }
 
 /* about */
@@ -86,10 +105,10 @@ a {
     text-align: center;
 }
 .card:hover .skillsIcon {
-    color: #008000;
+    color: var(--color-main);
 }
 .skillsText:hover {
-    border: 1px solid #008000;
+    border: 1px solid var(--color-main);
 }
 
 /* portfolio */
@@ -112,7 +131,7 @@ a {
     align-items: center;
 }
 .contactColumn i {
-    color: #198754;
+    color: var(--color-main);
 }
 
 /* footer */

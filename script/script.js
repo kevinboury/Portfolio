@@ -75,7 +75,7 @@ function createPortfolioFromJSON() {
                 card.classList.add("col-lg-4", "mt-4");
                 card.innerHTML = `
                     <div class="card portfolioContent">
-                    <img class="card-img-top" src="images/${item.image}" alt="Photo du site ${item.title}" loading="lazy">
+                    <img class="card-img-top" src="./images/${item.image}" alt="Photo du site ${item.title}" loading="lazy">
                     <div class="card-body">
                         <h3 class="card-title">${item.title}</h4>
                         <p class="card-text">${item.text}</p>

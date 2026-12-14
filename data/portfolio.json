@@ -1,18 +1,18 @@
 [
     {
-        "image": "image1.png",
+        "image": "projet_booki.png",
         "title": "Booki",
         "text": "Création d'un site web statique réalisé à partir d'une maquette Figma. HTML, CSS.",
         "link": "#"
     },
     {
-        "image": "image3.png",
+        "image": "projet_kasa.png",
         "title": "Kasa",
         "text": "Développement d'un site web dynamique pour une agence de voyage. Développement en composants et Single Page Application. JavaScript, React",
         "link": "#"
     },
     {
-        "image": "image4_Eco-Bliss-Bath-Tests.webp",
+        "image": "projet_Eco-Bliss-Bath-Tests.webp",
         "title": "Eco Bliss Bath",
         "text": "Projet de tests automatisés réalisé avec Cypress.",
         "link": "https://github.com/kevinboury/OpenClassrooms-project-10-Eco-Bliss-Bath"
