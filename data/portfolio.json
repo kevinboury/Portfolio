@@ -3,13 +3,13 @@
         "image": "projet_booki.png",
         "title": "Booki",
         "text": "Création d'un site web statique réalisé à partir d'une maquette Figma. HTML, CSS.",
-        "link": "#"
+        "link": "https://github.com/kevinboury/OpenClassrooms-project-3-Booki"
     },
     {
         "image": "projet_kasa.png",
         "title": "Kasa",
         "text": "Développement d'un site web dynamique pour une agence de voyage. Développement en composants et Single Page Application. JavaScript, React",
-        "link": "#"
+        "link": "https://github.com/kevinboury/OpenClassrooms-project-8-Kasa"
     },
     {
         "image": "projet_Eco-Bliss-Bath-Tests.webp",
