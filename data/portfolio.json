@@ -2,19 +2,19 @@
     {
         "image": "projet_booki.png",
         "title": "Booki",
-        "text": "Création d'un site web statique réalisé à partir d'une maquette Figma. HTML, CSS.",
+        "text": "Création d'un site web statique réalisé à partir d'une maquette Figma. HTML, CSS, accessibilité et responsivité.",
         "link": "https://github.com/kevinboury/OpenClassrooms-project-3-Booki"
     },
     {
         "image": "projet_kasa.png",
         "title": "Kasa",
-        "text": "Développement d'un site web dynamique pour une agence de voyage. Développement en composants et Single Page Application. JavaScript, React",
+        "text": "Développement d'un site web dynamique pour une agence de voyage. Développement en composants et Single Page Application. JavaScript, React, tests unitaires",
         "link": "https://github.com/kevinboury/OpenClassrooms-project-8-Kasa"
     },
     {
         "image": "projet_Eco-Bliss-Bath-Tests.webp",
         "title": "Eco Bliss Bath",
-        "text": "Projet de tests automatisés réalisé avec Cypress.",
+        "text": "Déploiement d'une campagne de tests automatisés, réalisée avec Cypress. Tests orientés fonctionnalités, tests d'API, Smoke tests, développement selon priorité",
         "link": "https://github.com/kevinboury/OpenClassrooms-project-10-Eco-Bliss-Bath"
     }
 ]
